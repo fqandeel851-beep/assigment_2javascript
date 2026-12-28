@@ -91,6 +91,7 @@ var My_age
 var myClass
 var $
 var HELLO
+
 // illagel
 // var My-name
 // var my^class
@@ -100,4 +101,7 @@ var HELLO
 
 // Q#3
 // a A heading stating Rules of naming js variable
-// document.write(<h1>Rules of naming JS variables</h1>)
+document.write("<h1>Rules of naming JS variables</h1> <br>")
+// b variable only contain_______,_________,______________and_________.
+document.write("<p>variable names can only contain number,$,_</p>")
+// $,_,hello$,HY,
