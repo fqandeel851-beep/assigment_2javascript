@@ -38,7 +38,7 @@ book ="the smart way to learn javascript"
 alert(book)
 
 // Q#8 write a script to display this in browser through js
-document.write("Yah! I can write HTML content through javascript😎 \n")
+document.write("Yah! I can write HTML content through javascript😎 <br>")
 
 // Q#9 Store following stirng in a variable and show in alert and browser through js
 var design ="▃ ▃ ▃ ▃ ▃ ▃ ▃ இଘ♨︎இଘ ▃ ▃ ▃ ▃ ▃ ▃ ▃"
@@ -46,7 +46,7 @@ alert(design)
 
 // ________________________________Chapter 2
 
-document.write("CHAPTER 3 \n")
+document.write("CHAPTER 3 <br>")
 alert("Chapter 3")
 
 // Q#1 Declare a variable called age and assign ti it your age show  your age in analert box
@@ -76,7 +76,7 @@ document.write(by)
 var Visitor_names="Aliza"
 var product = "Shoes"
 var quantity = 3
-document.write(Visitor_name +" "  + product + " " + quantity )
+document.write(Visitor_names +" "  + product + " " + quantity )
 
 // ________________________________Chapter4
 //Q#1 Declare 3 variable in one statement 
@@ -101,7 +101,13 @@ var HELLO
 
 // Q#3
 // a A heading stating Rules of naming js variable
-document.write("<h1>Rules of naming JS variables</h1> <br>")
-// b variable only contain_______,_________,______________and_________.
-document.write("<p>variable names can only contain number,$,_</p>")
+document.write("<br> <h1>Rules of naming JS variables</h1><br>")
+// // b variable only contain_______,_________,______________and_________.
+document.write("<br><p>variable names can only contain number,$,_</p>")
 // $,_,hello$,HY,
+
+// _____________________________chapter-5
+// // write a program that take two numbers and them in a new variable show the result in our browser
+let add = 5
+let add1 = 6
+document.write(add + add1)
