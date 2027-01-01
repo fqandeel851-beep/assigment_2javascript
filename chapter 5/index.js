@@ -114,11 +114,18 @@ document.write("<br> Your age is" +" " + age)
 // Q#12
 
 let radius = 20
+let circumference = 2*3.142*radius
+document.write("<br> Circumference of the circle is " + circumference)
+let area = 3.142*radius*radius
+document.write("<br>Area of the circle is"+area)
 // Q#13
-let snaks = "lays"
+let snack = "lays."
 let current_age = 15
 let maximumage = 30
 let estimated_amount = 2
+let years_remaining = maximumage - current_age
+let totalsnack = years_remaining *365 *estimated_amount
+document.write("<br> You  will need" + " "+ totalsnack +" " + snack )
 
 
 
