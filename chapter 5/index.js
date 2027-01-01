@@ -125,7 +125,7 @@ let maximumage = 30
 let estimated_amount = 2
 let years_remaining = maximumage - current_age
 let totalsnack = years_remaining *365 *estimated_amount
-document.write("<br> You  will need" + " "+ totalsnack +" " + snack )
+document.write("<br> You  will need" + " "+ totalsnack +" " + snack +" "+" to last you until the age of "+ maximumage)
 
 
 
